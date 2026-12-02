@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Expense Tracker</string>
+
+    <!-- List screen -->
+    <string name="expenses_title">Expenses</string>
+    <string name="add">Add</string>
+    <string name="delete">Delete</string>
+    <string name="this_month">This month: %1$s</string>
+    <string name="range_total">In selected range: %1$s (%2$d items)</string>
+    <string name="all_dates">Showing: all dates</string>
+    <string name="range_label">Showing: %1$s – %2$s</string>
+    <string name="default_range_hint">Default range: last %1$d months (K = %1$d)</string>
+    <string name="change_range">Change range</string>
+    <string name="show_all">Show all</string>
+    <string name="reset_range">Last %1$d months</string>
+    <string name="all">All</string>
+    <string name="no_expenses">No expenses in this range yet. Tap + to add one.</string>
+
+    <!-- Add / edit screen -->
+    <string name="add_expense">Add expense</string>
+    <string name="edit_expense">Edit expense</string>
+    <string name="back">Back</string>
+    <string name="amount">Amount</string>
+    <string name="note">Note</string>
+    <string name="date">Date</string>
+    <string name="pick_date">Pick date</string>
+    <string name="category">Category: %1$s</string>
+    <string name="default_date_hint">Default: %1$d days before today (D = %1$d)</string>
+    <string name="enter_positive">Enter a positive number</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="ok">OK</string>
+
+    <!-- Undo snackbar (Exercise 2.3) -->
+    <string name="deleted_undo">Deleted. Undo (%1$ds)</string>
+    <string name="undo">Undo</string>
+</resources>
